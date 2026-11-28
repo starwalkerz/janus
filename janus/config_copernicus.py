@@ -284,6 +284,7 @@ class Config:
             "civic-emancipation-pendulum-yardstick"
             "institutional-category-inversion"
             "projective-stasis-jump-cut"
+            "monetary-hegemony-cycle-yardstick"
         ]
     )
 
